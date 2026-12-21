@@ -1,0 +1,330 @@
+{
+  "default": {
+    "_ZN12ColorManager17rgb_to_hsv_kernelEPhS0_ii": [
+      "|u1",
+      [
+        49152
+      ],
+      "cee705824a1c438a8c24f536c3239144e9308323bf2d66e96935f6142acfa535"
+    ],
+    "_ZN12ColorManager19rgb_to_ycrcb_kernelEPhS0_ii": [
+      "|u1",
+      [
+        49152
+      ],
+      "dbd5ac1b5b93904af2f9f435358ec5e996ab967de10add4fc08cb6a5502faf30"
+    ],
+    "_ZN12ColorManager19whitebalance_deviceEPhiifff": [
+      "|u1",
+      [
+        49152
+      ],
+      "16b51d64e03285f9a5e81792247b22e243416a3fae6be9fb70f64b3adfc0d6e3"
+    ],
+    "_ZN12ColorManager30adjust_contrast_inplace_kernelEPhiif": [
+      "|u1",
+      [
+        49152
+      ],
+      "fbb17c30b2ee7b306b43349c6754664945f2af4316de3cf9c0c7935a823e50ca"
+    ],
+    "_ZN12ColorManager32adjust_saturation_inplace_kernelEPhiif": [
+      "|u1",
+      [
+        49152
+      ],
+      "43499a58970ffa612c7cf69b930f5e0aff87e39440c4f17e2e57a32a495be04d"
+    ],
+    "_ZN9RealColor12GPU_RGB2GRAYEPhS0_ii": [
+      "|u1",
+      [
+        16384
+      ],
+      "07c0a04b5b460a866a55a2394c562218c440e251722f850d3f48f68a73b73155"
+    ],
+    "_ZN3sgm52_GLOBAL__N__259cadf1_19_census_transform_cu_7c6a682417sobel_edge_kernelIhEEvPhPKT_iii": [
+      "|u1",
+      [
+        16384
+      ],
+      "a40448e1bc157fd3b0006dc3ea1617d83c077d3fd633d7958b2d4a05977b4374"
+    ],
+    "_ZN3sgm52_GLOBAL__N__259cadf1_19_census_transform_cu_7c6a682423census_transform_kernelIhEEvPyPKT_iii": [
+      "<u8",
+      [
+        16384
+      ],
+      "e5660e315f32ba5947f06ee10042480f3d4cd14985b6e8c8088461736fac8df4"
+    ],
+    "_ZN3sgm52_GLOBAL__N__259cadf1_19_census_transform_cu_7c6a682423symmetric_census_kernelIhEEvPjPKT_iii": [
+      "<u4",
+      [
+        16384
+      ],
+      "860c482158075c5c6325eb0a61d8e987722c2c9cf1adc393ece4e34a41bc5b43"
+    ],
+    "_ZN49_GLOBAL__N__075d5005_16_median_filter_cu_cb3d39b720median_kernel_3x3_8uEPKhPhiii": [
+      "|u1",
+      [
+        16384
+      ],
+      "defd56a7d7ded4a0fe3f6d625fc33cf3c4952ab9c6f476b785b69652530f5bb9"
+    ],
+    "_ZN49_GLOBAL__N__075d5005_16_median_filter_cu_cb3d39b723median_kernel_3x3_8u_v4EPKhPhiii": [
+      "|u1",
+      [
+        16384
+      ],
+      "defd56a7d7ded4a0fe3f6d625fc33cf3c4952ab9c6f476b785b69652530f5bb9"
+    ],
+    "_ZN3sgm52_GLOBAL__N__259cadf1_19_census_transform_cu_7c6a682417sobel_edge_kernelItEEvPhPKT_iii": [
+      "|u1",
+      [
+        16384
+      ],
+      "a40448e1bc157fd3b0006dc3ea1617d83c077d3fd633d7958b2d4a05977b4374"
+    ],
+    "_ZN3sgm52_GLOBAL__N__259cadf1_19_census_transform_cu_7c6a682423census_transform_kernelItEEvPyPKT_iii": [
+      "<u8",
+      [
+        16384
+      ],
+      "e5660e315f32ba5947f06ee10042480f3d4cd14985b6e8c8088461736fac8df4"
+    ],
+    "_ZN3sgm52_GLOBAL__N__259cadf1_19_census_transform_cu_7c6a682423symmetric_census_kernelItEEvPjPKT_iii": [
+      "<u4",
+      [
+        16384
+      ],
+      "860c482158075c5c6325eb0a61d8e987722c2c9cf1adc393ece4e34a41bc5b43"
+    ],
+    "_ZN49_GLOBAL__N__075d5005_16_median_filter_cu_cb3d39b721median_kernel_3x3_16uEPKtPtiii": [
+      "<u2",
+      [
+        16384
+      ],
+      "d6cea020024aae8f5769adb25f9814169258074cdbc97d6918a5ae742280a93f"
+    ],
+    "_ZN49_GLOBAL__N__075d5005_16_median_filter_cu_cb3d39b724median_kernel_3x3_16u_v2EPKtPtiii": [
+      "<u2",
+      [
+        16384
+      ],
+      "d6cea020024aae8f5769adb25f9814169258074cdbc97d6918a5ae742280a93f"
+    ],
+    "_ZN3sgm52_GLOBAL__N__259cadf1_19_census_transform_cu_7c6a682417sobel_edge_kernelIjEEvPhPKT_iii": [
+      "|u1",
+      [
+        16384
+      ],
+      "a40448e1bc157fd3b0006dc3ea1617d83c077d3fd633d7958b2d4a05977b4374"
+    ],
+    "_ZN3sgm52_GLOBAL__N__259cadf1_19_census_transform_cu_7c6a682423census_transform_kernelIjEEvPyPKT_iii": [
+      "<u8",
+      [
+        16384
+      ],
+      "e5660e315f32ba5947f06ee10042480f3d4cd14985b6e8c8088461736fac8df4"
+    ],
+    "_ZN3sgm52_GLOBAL__N__259cadf1_19_census_transform_cu_7c6a682423symmetric_census_kernelIjEEvPjPKT_iii": [
+      "<u4",
+      [
+        16384
+      ],
+      "860c482158075c5c6325eb0a61d8e987722c2c9cf1adc393ece4e34a41bc5b43"
+    ],
+    "_Z24UnpackRenderTargetKernelPyPhPfii": [
+      "<u4",
+      [
+        16384
+      ],
+      "4705c574779c9f4c7ccebdd61ec46d8f728fe8ab704c765026cc7f370c940487"
+    ],
+    "_Z24UnpackRenderTargetKernelPyPhPfii:depth": [
+      "<u4",
+      [
+        16384
+      ],
+      "999b5382075e99fc59c39652a6d0776f0c73f49866ad762d450569c51a30f5db"
+    ],
+    "_Z23ClearRenderTargetKernelPyyi": [
+      "<u8",
+      [
+        16384
+      ],
+      "b8037ce954e748c2216452cdf9da2cfbdc197ee1c13e3ff98abe9b9d15c2c4d3"
+    ],
+    "_Z20transformPointkernelPK5PointiPS_PN5Eigen6MatrixIdLi4ELi4ELi0ELi4ELi4EEE": [
+      "<f4",
+      [
+        16384,
+        6
+      ],
+      "fe986a9f279661ff2cfb5d8916d7a75946482a02b07e1dede344c6f8108ec1fb"
+    ]
+  },
+  "random": {
+    "_ZN12ColorManager17rgb_to_hsv_kernelEPhS0_ii": [
+      "|u1",
+      [
+        49152
+      ],
+      "3914f7a5c8926652fb4b02323333b2b065b774ec0fe083d1635827fe688dfe0f"
+    ],
+    "_ZN12ColorManager19rgb_to_ycrcb_kernelEPhS0_ii": [
+      "|u1",
+      [
+        49152
+      ],
+      "16b273b81ff44f0be900e1c760b2d58956253dfed121741f081f760f76a6d9c5"
+    ],
+    "_ZN12ColorManager19whitebalance_deviceEPhiifff": [
+      "|u1",
+      [
+        49152
+      ],
+      "63741badb10dfb4464ae45afa0f763ea811775cbda5cbc8d46b10933fbe3064d"
+    ],
+    "_ZN12ColorManager30adjust_contrast_inplace_kernelEPhiif": [
+      "|u1",
+      [
+        49152
+      ],
+      "6bbb2ea370d23de466701bf97f59e76fefe3b6af43ac14e45fc6e4a2500f16b0"
+    ],
+    "_ZN12ColorManager32adjust_saturation_inplace_kernelEPhiif": [
+      "|u1",
+      [
+        49152
+      ],
+      "7ae118eb412630560cd0acda473ad93dcada65b740fee342a8a62ea8830c1017"
+    ],
+    "_ZN9RealColor12GPU_RGB2GRAYEPhS0_ii": [
+      "|u1",
+      [
+        16384
+      ],
+      "865da0d54e639d06f03e3bbbb5646c7702abff5764889b8c47e18a6c0cf8d090"
+    ],
+    "_ZN3sgm52_GLOBAL__N__259cadf1_19_census_transform_cu_7c6a682417sobel_edge_kernelIhEEvPhPKT_iii": [
+      "|u1",
+      [
+        16384
+      ],
+      "a818878cff237b12557d4cf46245f286d384d6ad1e0fd1e4bf10111c9d0e19ba"
+    ],
+    "_ZN3sgm52_GLOBAL__N__259cadf1_19_census_transform_cu_7c6a682423census_transform_kernelIhEEvPyPKT_iii": [
+      "<u8",
+      [
+        16384
+      ],
+      "03bd34cece1ed3b638d87916310cea4989c436f62d9e75288c87174bfd870b0c"
+    ],
+    "_ZN3sgm52_GLOBAL__N__259cadf1_19_census_transform_cu_7c6a682423symmetric_census_kernelIhEEvPjPKT_iii": [
+      "<u4",
+      [
+        16384
+      ],
+      "2579d28091d51d0da2f7057debe41366c70b5e35850397c020ee4051d8a6be1c"
+    ],
+    "_ZN49_GLOBAL__N__075d5005_16_median_filter_cu_cb3d39b720median_kernel_3x3_8uEPKhPhiii": [
+      "|u1",
+      [
+        16384
+      ],
+      "54003e5197bc939538cf6082cac5ede85997d43c6d894c946be299c775787bd5"
+    ],
+    "_ZN49_GLOBAL__N__075d5005_16_median_filter_cu_cb3d39b723median_kernel_3x3_8u_v4EPKhPhiii": [
+      "|u1",
+      [
+        16384
+      ],
+      "54003e5197bc939538cf6082cac5ede85997d43c6d894c946be299c775787bd5"
+    ],
+    "_ZN3sgm52_GLOBAL__N__259cadf1_19_census_transform_cu_7c6a682417sobel_edge_kernelItEEvPhPKT_iii": [
+      "|u1",
+      [
+        16384
+      ],
+      "e8270de2b36e63b693f58d30b0759693bca3df206fb6b3d3deeab50f4ae392e8"
+    ],
+    "_ZN3sgm52_GLOBAL__N__259cadf1_19_census_transform_cu_7c6a682423census_transform_kernelItEEvPyPKT_iii": [
+      "<u8",
+      [
+        16384
+      ],
+      "aa8a58d57a6348b1daf90f49561ed9ed29e51f9a112599f14cf40f0dac22595f"
+    ],
+    "_ZN3sgm52_GLOBAL__N__259cadf1_19_census_transform_cu_7c6a682423symmetric_census_kernelItEEvPjPKT_iii": [
+      "<u4",
+      [
+        16384
+      ],
+      "26e94c2d564ffc2653c17040ffb95ea2b22d10e79f51add2b7e30121797abe83"
+    ],
+    "_ZN49_GLOBAL__N__075d5005_16_median_filter_cu_cb3d39b721median_kernel_3x3_16uEPKtPtiii": [
+      "<u2",
+      [
+        16384
+      ],
+      "f6f72d678b533ea055871dcb5638af9f29dda0a4ee7d41d4d7d00dbb2324b9d4"
+    ],
+    "_ZN49_GLOBAL__N__075d5005_16_median_filter_cu_cb3d39b724median_kernel_3x3_16u_v2EPKtPtiii": [
+      "<u2",
+      [
+        16384
+      ],
+      "f6f72d678b533ea055871dcb5638af9f29dda0a4ee7d41d4d7d00dbb2324b9d4"
+    ],
+    "_ZN3sgm52_GLOBAL__N__259cadf1_19_census_transform_cu_7c6a682417sobel_edge_kernelIjEEvPhPKT_iii": [
+      "|u1",
+      [
+        16384
+      ],
+      "1a2cf6fc589b9ea6b9db951e7f53c2d180ebba362e3e94068c3f478102010468"
+    ],
+    "_ZN3sgm52_GLOBAL__N__259cadf1_19_census_transform_cu_7c6a682423census_transform_kernelIjEEvPyPKT_iii": [
+      "<u8",
+      [
+        16384
+      ],
+      "f2c91665b1b9529c61455ea65167b14b04bb9a2fb3959877a205f599a585202d"
+    ],
+    "_ZN3sgm52_GLOBAL__N__259cadf1_19_census_transform_cu_7c6a682423symmetric_census_kernelIjEEvPjPKT_iii": [
+      "<u4",
+      [
+        16384
+      ],
+      "c05c83a2024b6d4f59fdeedd2a7c51deb3b22d271e3713611d4abdd0bcde9e77"
+    ],
+    "_Z24UnpackRenderTargetKernelPyPhPfii": [
+      "<u4",
+      [
+        16384
+      ],
+      "4fc5425f8391e03004e822cb7e8638d4d012950c84c7d1b62518af668ebff6b6"
+    ],
+    "_Z24UnpackRenderTargetKernelPyPhPfii:depth": [
+      "<u4",
+      [
+        16384
+      ],
+      "0c8b6100266e109dcaec056b10009538291fc32bbfca74c948bac588fb02f5b6"
+    ],
+    "_Z23ClearRenderTargetKernelPyyi": [
+      "<u8",
+      [
+        16384
+      ],
+      "b8037ce954e748c2216452cdf9da2cfbdc197ee1c13e3ff98abe9b9d15c2c4d3"
+    ],
+    "_Z20transformPointkernelPK5PointiPS_PN5Eigen6MatrixIdLi4ELi4ELi0ELi4ELi4EEE": [
+      "<f4",
+      [
+        16384,
+        6
+      ],
+      "3a708c75c7dd48abf6914efc3e0d50001d0063df92bbe247fd4311daeb17cca3"
+    ]
+  }
+}
