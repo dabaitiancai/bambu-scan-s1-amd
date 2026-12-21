@@ -1,0 +1,4 @@
+LIBRARY lz4.dll
+EXPORTS
+ LZ4_compress_default
+ LZ4_decompress_safe
